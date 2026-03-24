@@ -31,5 +31,22 @@ aside, footer { font-style: italic; }
 h1, h2, h3 {font-family: Arial, Helvetica, sans-serif}
 
 table, th, td { border: 1px solid black; }
+#images { text-align : center;   }
+#h3headings{color: red}
+.special {
+          color: darkorange;
+          font-weight:bold;
+         }  
 
+.month{text-align: right}
+ol ul{list-style-type: square;}
+
+aside:hover {
+    display: none;
+}
+
+nav:hover {
+    background-color: rgb(0, 247, 255);
+    border: 2px solid;
+    border-color: rgb(8, 8, 142)}
     
