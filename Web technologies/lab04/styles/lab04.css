@@ -1,0 +1,35 @@
+/*
+
+filename: sophianguyen
+
+author: Sophia Nguyen
+
+created: 24/03/2026
+
+last modified: 24/03/2026
+
+description: lab04.html
+
+*/
+
+h1 { 
+    color: purple; 
+    font-size: 2em; 
+    font-weight: bold; 
+}
+* { font-family: calibri, sans-serif }
+ 
+* { color: #2F4F4F}
+
+h2 { 
+    color: rgb(0,128,128); 
+    font-size: 1.5em; 
+    font-weight: bold; 
+}
+aside, footer { font-style: italic; }    
+
+h1, h2, h3 {font-family: Arial, Helvetica, sans-serif}
+
+table, th, td { border: 1px solid black; }
+
+    
