@@ -42,11 +42,17 @@ table, th, td { border: 1px solid black; }
 ol ul{list-style-type: square;}
 
 aside:hover {
-    display: none;
+    opacity: 0;
 }
 
-nav:hover {
+nav a:hover {
     background-color: rgb(0, 247, 255);
     border: 2px solid;
     border-color: rgb(8, 8, 142)}
     
+
+nav a {
+          text-decoration: none;
+          padding:0.2em 0.6em;
+          border: 4px solid #ccc;
+         }  
